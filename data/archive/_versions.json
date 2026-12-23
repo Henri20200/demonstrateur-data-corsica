@@ -4210,8 +4210,21 @@
       "resolved_url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/FR/SPO-FR41001_8.parquet",
       "revision_policy": "unknown",
       "sha256": "4dc22de4d61d0249498ce29fd52948902dd4bc3609bb97763508b8bd115440cc",
-      "superseded_at": null,
+      "superseded_at": "2026-12-23T14:08:11.098982Z",
       "taille_octets": 137484
+    },
+    {
+      "fichier_archive": "20261223T140811Z_786248ad.parquet",
+      "first_observed_at": "2026-12-23T14:08:11.098982Z",
+      "origine": "collecte",
+      "payload_archived": true,
+      "payload_key": "archive/aee_no2_ajaccio_canetto_continu/2026/12/20261223T140811Z_786248ad29550b5d5628c169e18dece7f0e0b6b00058576af16553d4da581e99.parquet",
+      "payload_sha256": "786248ad29550b5d5628c169e18dece7f0e0b6b00058576af16553d4da581e99",
+      "resolved_url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/FR/SPO-FR41001_8.parquet",
+      "revision_policy": "unknown",
+      "sha256": "786248ad29550b5d5628c169e18dece7f0e0b6b00058576af16553d4da581e99",
+      "superseded_at": null,
+      "taille_octets": 137583
     }
   ],
   "aee_no2_ajaccio_canetto_valide": [
@@ -25254,8 +25267,21 @@
       "resolved_url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/FR/SPO-FR41001_7.parquet",
       "revision_policy": "unknown",
       "sha256": "0190466ee18eb087168be7344f911f41912c6255d2d7d5737b7b8f79782b9661",
-      "superseded_at": null,
+      "superseded_at": "2026-12-23T14:07:53.105752Z",
       "taille_octets": 146015
+    },
+    {
+      "fichier_archive": "20261223T140753Z_fb530636.parquet",
+      "first_observed_at": "2026-12-23T14:07:53.105752Z",
+      "origine": "collecte",
+      "payload_archived": true,
+      "payload_key": "archive/aee_o3_ajaccio_canetto_continu/2026/12/20261223T140753Z_fb53063689275f6fa5c8bdf7e77ee24ced1660cf3570e48ae2c705b921019fcc.parquet",
+      "payload_sha256": "fb53063689275f6fa5c8bdf7e77ee24ced1660cf3570e48ae2c705b921019fcc",
+      "resolved_url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/FR/SPO-FR41001_7.parquet",
+      "revision_policy": "unknown",
+      "sha256": "fb53063689275f6fa5c8bdf7e77ee24ced1660cf3570e48ae2c705b921019fcc",
+      "superseded_at": null,
+      "taille_octets": 146126
     }
   ],
   "aee_o3_ajaccio_canetto_valide": [
@@ -46232,8 +46258,21 @@
       "resolved_url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/FR/SPO-FR41024_7.parquet",
       "revision_policy": "unknown",
       "sha256": "631b32e97caef6eccd96f0309fb5de497912df0a9cf534dd937f6fa7a13d5025",
-      "superseded_at": null,
+      "superseded_at": "2026-12-23T14:08:07.123019Z",
       "taille_octets": 143540
+    },
+    {
+      "fichier_archive": "20261223T140807Z_69b6a77e.parquet",
+      "first_observed_at": "2026-12-23T14:08:07.123019Z",
+      "origine": "collecte",
+      "payload_archived": true,
+      "payload_key": "archive/aee_o3_venaco_continu/2026/12/20261223T140807Z_69b6a77e0ca4ac694e3fab24788caa32ee0d97f6491d364ecaa1da64439e1b65.parquet",
+      "payload_sha256": "69b6a77e0ca4ac694e3fab24788caa32ee0d97f6491d364ecaa1da64439e1b65",
+      "resolved_url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/FR/SPO-FR41024_7.parquet",
+      "revision_policy": "unknown",
+      "sha256": "69b6a77e0ca4ac694e3fab24788caa32ee0d97f6491d364ecaa1da64439e1b65",
+      "superseded_at": null,
+      "taille_octets": 143637
     }
   ],
   "aee_o3_venaco_valide": [
@@ -50738,8 +50777,21 @@
       "resolved_url": "https://opendata.edf.fr/api/explore/v2.1/catalog/datasets/production-delectricite-par-filiere-en-temps-reel/exports/csv",
       "revision_policy": "unknown",
       "sha256": "ab1c8899fb645705873e23ef6cc69f010b3d438a08b98e69049dca58b5ba32aa",
-      "superseded_at": null,
+      "superseded_at": "2026-12-23T14:07:29.774859Z",
       "taille_octets": 396686
+    },
+    {
+      "fichier_archive": "20261223T140729Z_ad22c0c7.csv",
+      "first_observed_at": "2026-12-23T14:07:29.774859Z",
+      "origine": "collecte",
+      "payload_archived": true,
+      "payload_key": "archive/edf_mix_temps_reel/2026/12/20261223T140729Z_ad22c0c719073e3cc4d8a0c11c8575c8a08b4a8d04220eaef9d9cba129ba59be.csv",
+      "payload_sha256": "ad22c0c719073e3cc4d8a0c11c8575c8a08b4a8d04220eaef9d9cba129ba59be",
+      "resolved_url": "https://opendata.edf.fr/api/explore/v2.1/catalog/datasets/production-delectricite-par-filiere-en-temps-reel/exports/csv",
+      "revision_policy": "unknown",
+      "sha256": "ad22c0c719073e3cc4d8a0c11c8575c8a08b4a8d04220eaef9d9cba129ba59be",
+      "superseded_at": null,
+      "taille_octets": 397014
     }
   ],
   "entsoe_charge_sardaigne_2019": [
@@ -54850,8 +54902,21 @@
       "resolved_url": "https://files.data.gouv.fr/ineris/lcsqa/concentrations-de-polluants-atmospheriques-reglementes/temps-reel/2026/FR_E2_2026-12-21.csv",
       "revision_policy": "unknown",
       "sha256": "6e5a941c19c1664745747f337349a201d2ebc488b67a5fc2f551c0affa28334b",
-      "superseded_at": null,
+      "superseded_at": "2026-12-23T14:07:38.228249Z",
       "taille_octets": 12790706
+    },
+    {
+      "fichier_archive": "20261223T140738Z_971ad8eb.csv",
+      "first_observed_at": "2026-12-23T14:07:38.228249Z",
+      "origine": "collecte",
+      "payload_archived": true,
+      "payload_key": "archive/lcsqa_temps_reel/2026/12/20261223T140738Z_971ad8ebff583c439afdce35a32bbb6e334eaa9fd2ef7045ad88148c299ccc26.csv",
+      "payload_sha256": "971ad8ebff583c439afdce35a32bbb6e334eaa9fd2ef7045ad88148c299ccc26",
+      "resolved_url": "https://files.data.gouv.fr/ineris/lcsqa/concentrations-de-polluants-atmospheriques-reglementes/temps-reel/2026/FR_E2_2026-12-21.csv",
+      "revision_policy": "unknown",
+      "sha256": "971ad8ebff583c439afdce35a32bbb6e334eaa9fd2ef7045ad88148c299ccc26",
+      "superseded_at": null,
+      "taille_octets": 12798266
     }
   ],
   "meteo_horaire_corse": [
@@ -56295,8 +56360,21 @@
       "resolved_url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/HOR/H_20_latest-2025-2026.csv.gz",
       "revision_policy": "unknown",
       "sha256": "12d3b5da8e269dccfc789076f36f212e96f101f7194edf2e0e2da88a12af7b8c",
-      "superseded_at": null,
+      "superseded_at": "2026-12-23T14:07:46.422576Z",
       "taille_octets": 34109246
+    },
+    {
+      "fichier_archive": "20261223T140746Z_0e4627f5.csv.gz",
+      "first_observed_at": "2026-12-23T14:07:46.422576Z",
+      "origine": "collecte",
+      "payload_archived": true,
+      "payload_key": "archive/meteo_horaire_corse/2026/12/20261223T140746Z_0e4627f5ada8872bf4aa44b26a3808eee9ae9e818a7fe214a72904c303769709.csv.gz",
+      "payload_sha256": "0e4627f5ada8872bf4aa44b26a3808eee9ae9e818a7fe214a72904c303769709",
+      "resolved_url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/HOR/H_20_latest-2025-2026.csv.gz",
+      "revision_policy": "unknown",
+      "sha256": "0e4627f5ada8872bf4aa44b26a3808eee9ae9e818a7fe214a72904c303769709",
+      "superseded_at": null,
+      "taille_octets": 34156701
     }
   ],
   "meteo_horaire_corse_2020_2024": [
