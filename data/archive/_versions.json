@@ -4353,8 +4353,21 @@
       "resolved_url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/FR/SPO-FR41001_8.parquet",
       "revision_policy": "unknown",
       "sha256": "8a8b62243a0d9a125472e164142fb81182a875d0053b3dc15936174e27c1eff0",
-      "superseded_at": null,
+      "superseded_at": "2026-12-27T22:31:16.296405Z",
       "taille_octets": 138948
+    },
+    {
+      "fichier_archive": "20261227T223116Z_46bd669c.parquet",
+      "first_observed_at": "2026-12-27T22:31:16.296405Z",
+      "origine": "collecte",
+      "payload_archived": true,
+      "payload_key": "archive/aee_no2_ajaccio_canetto_continu/2026/12/20261227T223116Z_46bd669c1623785c0878b812443400432cf9e0507f0d79d541887490714b09d1.parquet",
+      "payload_sha256": "46bd669c1623785c0878b812443400432cf9e0507f0d79d541887490714b09d1",
+      "resolved_url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/FR/SPO-FR41001_8.parquet",
+      "revision_policy": "unknown",
+      "sha256": "46bd669c1623785c0878b812443400432cf9e0507f0d79d541887490714b09d1",
+      "superseded_at": null,
+      "taille_octets": 139067
     }
   ],
   "aee_no2_ajaccio_canetto_valide": [
@@ -25540,8 +25553,21 @@
       "resolved_url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/FR/SPO-FR41001_7.parquet",
       "revision_policy": "unknown",
       "sha256": "284acf10300ec04022b2cbfb23216a6adfacaca0b0b626fab30017ab315e483f",
-      "superseded_at": null,
+      "superseded_at": "2026-12-27T22:30:57.723986Z",
       "taille_octets": 147601
+    },
+    {
+      "fichier_archive": "20261227T223057Z_d57f6d3e.parquet",
+      "first_observed_at": "2026-12-27T22:30:57.723986Z",
+      "origine": "collecte",
+      "payload_archived": true,
+      "payload_key": "archive/aee_o3_ajaccio_canetto_continu/2026/12/20261227T223057Z_d57f6d3e052c4675fa464b6ac3974abbdc0c194557e2661059c2d14558bbdd9f.parquet",
+      "payload_sha256": "d57f6d3e052c4675fa464b6ac3974abbdc0c194557e2661059c2d14558bbdd9f",
+      "resolved_url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/FR/SPO-FR41001_7.parquet",
+      "revision_policy": "unknown",
+      "sha256": "d57f6d3e052c4675fa464b6ac3974abbdc0c194557e2661059c2d14558bbdd9f",
+      "superseded_at": null,
+      "taille_octets": 147711
     }
   ],
   "aee_o3_ajaccio_canetto_valide": [
@@ -46661,8 +46687,21 @@
       "resolved_url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/FR/SPO-FR41024_7.parquet",
       "revision_policy": "unknown",
       "sha256": "debf4dd9c6783137e07cec8893ecd8668a7d1abe923ad1417aeb0962d6c75aad",
-      "superseded_at": null,
+      "superseded_at": "2026-12-27T22:31:11.827119Z",
       "taille_octets": 145002
+    },
+    {
+      "fichier_archive": "20261227T223111Z_e39a6435.parquet",
+      "first_observed_at": "2026-12-27T22:31:11.827119Z",
+      "origine": "collecte",
+      "payload_archived": true,
+      "payload_key": "archive/aee_o3_venaco_continu/2026/12/20261227T223111Z_e39a6435194b49e71bef7f91660b5f7c3b01095ccc8a93c2392f6ad1f46b9aba.parquet",
+      "payload_sha256": "e39a6435194b49e71bef7f91660b5f7c3b01095ccc8a93c2392f6ad1f46b9aba",
+      "resolved_url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/FR/SPO-FR41024_7.parquet",
+      "revision_policy": "unknown",
+      "sha256": "e39a6435194b49e71bef7f91660b5f7c3b01095ccc8a93c2392f6ad1f46b9aba",
+      "superseded_at": null,
+      "taille_octets": 145113
     }
   ],
   "aee_o3_venaco_valide": [
@@ -51310,8 +51349,21 @@
       "resolved_url": "https://opendata.edf.fr/api/explore/v2.1/catalog/datasets/production-delectricite-par-filiere-en-temps-reel/exports/csv",
       "revision_policy": "unknown",
       "sha256": "d0e6e43733ead8c5cb34c5e40d66003b93d6f2ecf1dc5a5bacfdbf0ebad31574",
-      "superseded_at": null,
+      "superseded_at": "2026-12-27T22:30:37.911180Z",
       "taille_octets": 398845
+    },
+    {
+      "fichier_archive": "20261227T223037Z_04fc961a.csv",
+      "first_observed_at": "2026-12-27T22:30:37.911180Z",
+      "origine": "collecte",
+      "payload_archived": true,
+      "payload_key": "archive/edf_mix_temps_reel/2026/12/20261227T223037Z_04fc961a4a845cfc5741c694350d3cc93dbaaa9fcee2532f9a8dda0ce737ab11.csv",
+      "payload_sha256": "04fc961a4a845cfc5741c694350d3cc93dbaaa9fcee2532f9a8dda0ce737ab11",
+      "resolved_url": "https://opendata.edf.fr/api/explore/v2.1/catalog/datasets/production-delectricite-par-filiere-en-temps-reel/exports/csv",
+      "revision_policy": "unknown",
+      "sha256": "04fc961a4a845cfc5741c694350d3cc93dbaaa9fcee2532f9a8dda0ce737ab11",
+      "superseded_at": null,
+      "taille_octets": 398696
     }
   ],
   "entsoe_charge_sardaigne_2019": [
@@ -55526,8 +55578,21 @@
       "resolved_url": "https://files.data.gouv.fr/ineris/lcsqa/concentrations-de-polluants-atmospheriques-reglementes/temps-reel/2026/FR_E2_2026-12-25.csv",
       "revision_policy": "unknown",
       "sha256": "16f0a8080b34bfcb535631e1f1a7a0bcdf216872f96f0ae1087ef3593a1942d1",
-      "superseded_at": null,
+      "superseded_at": "2026-12-27T22:30:45.791636Z",
       "taille_octets": 12608612
+    },
+    {
+      "fichier_archive": "20261227T223045Z_d6c4a85f.csv",
+      "first_observed_at": "2026-12-27T22:30:45.791636Z",
+      "origine": "collecte",
+      "payload_archived": true,
+      "payload_key": "archive/lcsqa_temps_reel/2026/12/20261227T223045Z_d6c4a85fe56cd8d5b825c3ad085008910b3b75b7ad5fc253e93854ba51baaacd.csv",
+      "payload_sha256": "d6c4a85fe56cd8d5b825c3ad085008910b3b75b7ad5fc253e93854ba51baaacd",
+      "resolved_url": "https://files.data.gouv.fr/ineris/lcsqa/concentrations-de-polluants-atmospheriques-reglementes/temps-reel/2026/FR_E2_2026-12-25.csv",
+      "revision_policy": "unknown",
+      "sha256": "d6c4a85fe56cd8d5b825c3ad085008910b3b75b7ad5fc253e93854ba51baaacd",
+      "superseded_at": null,
+      "taille_octets": 12640921
     }
   ],
   "meteo_horaire_corse": [
