@@ -39,9 +39,9 @@
     "licence": "Licence Ouverte 2.0 (Etalab) — https://www.etalab.gouv.fr/licence-ouverte-open-licence",
     "format": "csv",
     "content_type": "text/csv; charset=utf-8",
-    "sha256": "3cf46f2370ee2ed282370975757dacfa1f205cf3581c5496bec33c73c49af80f",
-    "date_collecte": "2026-12-30",
-    "taille_octets": 400871
+    "sha256": "8b2e206af912106c7fa0249ea0cc82e95438d9e2c54c28d2a85d604430ba891f",
+    "date_collecte": "2026-12-31",
+    "taille_octets": 401098
   },
   "edf_courbe_charge_horaire": {
     "url": "https://opendata.edf.fr/api/explore/v2.1/catalog/datasets/courbe-de-charge-de-la-production-delectricite-par-filiere/exports/csv",
@@ -156,15 +156,15 @@
     "taille_octets": 5912656
   },
   "lcsqa_temps_reel": {
-    "url": "https://files.data.gouv.fr/ineris/lcsqa/concentrations-de-polluants-atmospheriques-reglementes/temps-reel/2026/FR_E2_2026-12-28.csv",
+    "url": "https://files.data.gouv.fr/ineris/lcsqa/concentrations-de-polluants-atmospheriques-reglementes/temps-reel/2026/FR_E2_2026-12-29.csv",
     "filename": "lcsqa_temps_reel.csv",
     "producteur": "LCSQA / Ineris — mesures des AASQA (Qualitair Corse pour l'île)",
     "licence": "Licence Ouverte 2.0 (Etalab) — https://www.etalab.gouv.fr/licence-ouverte-open-licence",
     "format": "csv",
     "content_type": "text/csv",
-    "sha256": "c461b82703f8a215e5f8f77f573401ce5f50ea455016c30763c8b970744b7eee",
-    "date_collecte": "2026-12-30",
-    "taille_octets": 12820925
+    "sha256": "57e25e540af33d180d5351d1b144446c23b9ef1c735e89d7b279acc0b70f4b5c",
+    "date_collecte": "2026-12-31",
+    "taille_octets": 12803452
   },
   "meteo_horaire_corse": {
     "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/HOR/H_20_latest-2025-2026.csv.gz",
@@ -173,9 +173,9 @@
     "licence": "Licence Ouverte 2.0 (Etalab) — https://www.etalab.gouv.fr/licence-ouverte-open-licence",
     "format": "csv.gz",
     "content_type": "application/gzip",
-    "sha256": "c04b61ebecf8a7989f05eddfdc33bf3f0ad4195f1d44c85bf5805c7767f27d5d",
-    "date_collecte": "2026-12-30",
-    "taille_octets": 34479451
+    "sha256": "f236f8dcb54a7f4da9c95507685b06218d3dbb63c655e0b749a077b945c276ce",
+    "date_collecte": "2026-12-31",
+    "taille_octets": 34527059
   },
   "aee_o3_ajaccio_canetto_valide": {
     "url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p-e1a/FR/SPO-FR41001_7.parquet",
@@ -185,7 +185,7 @@
     "format": "parquet",
     "content_type": "application/octet-stream",
     "sha256": "bc95475c3efaa7a5836ca4dfb7e6cd9f016b569090557a3bef29cbe6de327f0d",
-    "date_collecte": "2026-12-30",
+    "date_collecte": "2026-12-31",
     "taille_octets": 1688635
   },
   "aee_o3_ajaccio_canetto_continu": {
@@ -195,9 +195,9 @@
     "licence": "Réutilisation libre (CC-BY 4.0) — attribution : Agence européenne pour l'environnement (AEE). Donnée produite par Qualitair Corse, rapportée par le LCSQA/Ineris",
     "format": "parquet",
     "content_type": "application/octet-stream",
-    "sha256": "b2c99a1103ce1d69f27c30ab7cd5f71098d41884274407b4c46b26c4d8d12888",
-    "date_collecte": "2026-12-30",
-    "taille_octets": 148712
+    "sha256": "697d6971bbb93e115c975ac78b984ecc0855e52c2ae7bc53a27def588c937d90",
+    "date_collecte": "2026-12-31",
+    "taille_octets": 148911
   },
   "aee_o3_ajaccio_confina2_valide": {
     "url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p-e1a/FR/SPO-FR41063_7.parquet",
@@ -207,7 +207,7 @@
     "format": "parquet",
     "content_type": "application/octet-stream",
     "sha256": "8af0d3889b8e5e5d426977795352ae2e4bdc120b72899e12ef71d247857ec695",
-    "date_collecte": "2026-12-30",
+    "date_collecte": "2026-12-31",
     "taille_octets": 248109
   },
   "aee_o3_ajaccio_confina2_continu": {
@@ -217,9 +217,9 @@
     "licence": "Réutilisation libre (CC-BY 4.0) — attribution : Agence européenne pour l'environnement (AEE). Donnée produite par Qualitair Corse, rapportée par le LCSQA/Ineris",
     "format": "parquet",
     "content_type": "application/octet-stream",
-    "sha256": "977d2798ed3a39d419f1e95af6dd3ff978e2258e93240c8bd616c2079b9b40c5",
-    "date_collecte": "2026-12-30",
-    "taille_octets": 148255
+    "sha256": "70018be0273320070d2ae55b21acff0885fc7d23d41c3f18a4a36bbcae7fd23d",
+    "date_collecte": "2026-12-31",
+    "taille_octets": 148453
   },
   "aee_o3_bastia_giraud_valide": {
     "url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p-e1a/FR/SPO-FR41002_7.parquet",
@@ -229,7 +229,7 @@
     "format": "parquet",
     "content_type": "application/octet-stream",
     "sha256": "95856a727aa6fe540468479dc593c3ff39f3fb68d6bebd85630b3e3be821c45c",
-    "date_collecte": "2026-12-30",
+    "date_collecte": "2026-12-31",
     "taille_octets": 1647525
   },
   "aee_o3_bastia_giraud_continu": {
@@ -239,9 +239,9 @@
     "licence": "Réutilisation libre (CC-BY 4.0) — attribution : Agence européenne pour l'environnement (AEE). Donnée produite par Qualitair Corse, rapportée par le LCSQA/Ineris",
     "format": "parquet",
     "content_type": "application/octet-stream",
-    "sha256": "cc8529f59c0c2ad56e0081e2ca96befa6d7a9151b7fc08d2b68931040f6da420",
-    "date_collecte": "2026-12-30",
-    "taille_octets": 144729
+    "sha256": "94afdee884dc22186d38cf27ffbaa12f8612de8a6a98a71a5e42d71e0f2388f2",
+    "date_collecte": "2026-12-31",
+    "taille_octets": 144934
   },
   "aee_o3_bastia_montesoro_valide": {
     "url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p-e1a/FR/SPO-FR41017_7.parquet",
@@ -251,7 +251,7 @@
     "format": "parquet",
     "content_type": "application/octet-stream",
     "sha256": "04824971e1714c3ac89e554c4202961cd3483c03b0cda9d614c2e2abb2565259",
-    "date_collecte": "2026-12-30",
+    "date_collecte": "2026-12-31",
     "taille_octets": 1647749
   },
   "aee_o3_bastia_montesoro_continu": {
@@ -261,9 +261,9 @@
     "licence": "Réutilisation libre (CC-BY 4.0) — attribution : Agence européenne pour l'environnement (AEE). Donnée produite par Qualitair Corse, rapportée par le LCSQA/Ineris",
     "format": "parquet",
     "content_type": "application/octet-stream",
-    "sha256": "c7e28e9e884043e610ff869967f62985e8b1ee50b132f29c8cc6b14306edf15f",
-    "date_collecte": "2026-12-30",
-    "taille_octets": 148177
+    "sha256": "39a3338cb1e2b9bb62ec7bf8d4ef17a98bae6e512bed6436bbf468b2dc534d55",
+    "date_collecte": "2026-12-31",
+    "taille_octets": 148372
   },
   "aee_o3_bastia_marana_valide": {
     "url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p-e1a/FR/SPO-FR41004_7.parquet",
@@ -273,7 +273,7 @@
     "format": "parquet",
     "content_type": "application/octet-stream",
     "sha256": "816d2f2e961abadfb0335fa84e27fb8dd3639042c1b90e398b763eeb4bd114d1",
-    "date_collecte": "2026-12-30",
+    "date_collecte": "2026-12-31",
     "taille_octets": 1295969
   },
   "aee_o3_bastia_marana_continu": {
@@ -283,9 +283,9 @@
     "licence": "Réutilisation libre (CC-BY 4.0) — attribution : Agence européenne pour l'environnement (AEE). Donnée produite par Qualitair Corse, rapportée par le LCSQA/Ineris",
     "format": "parquet",
     "content_type": "application/octet-stream",
-    "sha256": "206796b74c5fbb4a58736b2ddaed7671a4a4020f6cc028d98793eacd75469801",
-    "date_collecte": "2026-12-30",
-    "taille_octets": 150860
+    "sha256": "fa13bc32e25de15cfaaf77ad7dbde5768e154020d77bea4a4f9e9a76515ed0a9",
+    "date_collecte": "2026-12-31",
+    "taille_octets": 151054
   },
   "aee_o3_venaco_valide": {
     "url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p-e1a/FR/SPO-FR41024_7.parquet",
@@ -295,7 +295,7 @@
     "format": "parquet",
     "content_type": "application/octet-stream",
     "sha256": "6cadb18e2e3876af760a7328dd1a1d21f53e8c9f3baaf5a4e60362eefcb4113c",
-    "date_collecte": "2026-12-30",
+    "date_collecte": "2026-12-31",
     "taille_octets": 1593681
   },
   "aee_o3_venaco_continu": {
@@ -305,9 +305,9 @@
     "licence": "Réutilisation libre (CC-BY 4.0) — attribution : Agence européenne pour l'environnement (AEE). Donnée produite par Qualitair Corse, rapportée par le LCSQA/Ineris",
     "format": "parquet",
     "content_type": "application/octet-stream",
-    "sha256": "58560b08d9af1ddb540dcf039d504fb0d10f76181ad3971aa65a7136c0fc2c41",
-    "date_collecte": "2026-12-30",
-    "taille_octets": 146117
+    "sha256": "55471600532676514a3cec5542d40cf6602dfaf9b382d01a2d6a38934623bd66",
+    "date_collecte": "2026-12-31",
+    "taille_octets": 146325
   },
   "aee_no2_ajaccio_canetto_valide": {
     "url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p-e1a/FR/SPO-FR41001_8.parquet",
@@ -317,7 +317,7 @@
     "format": "parquet",
     "content_type": "application/octet-stream",
     "sha256": "92e7b2844a1404c4d92f463bba7441d8705c1ccecdc48b84d7b9345de7d99369",
-    "date_collecte": "2026-12-30",
+    "date_collecte": "2026-12-31",
     "taille_octets": 1577742
   },
   "aee_no2_ajaccio_canetto_continu": {
@@ -327,9 +327,9 @@
     "licence": "Réutilisation libre (CC-BY 4.0) — attribution : Agence européenne pour l'environnement (AEE). Donnée produite par Qualitair Corse, rapportée par le LCSQA/Ineris",
     "format": "parquet",
     "content_type": "application/octet-stream",
-    "sha256": "1f2ca8fb03fa76d4901c84240e58590ab1532d3ef868b3ed7b17af17d5a0e1f9",
-    "date_collecte": "2026-12-30",
-    "taille_octets": 140068
+    "sha256": "372f623734addb8935c220e26521e4aa4348d78e95a7e62d9bcfd6e4c156d02e",
+    "date_collecte": "2026-12-31",
+    "taille_octets": 140262
   },
   "aee_no2_ajaccio_confina2_valide": {
     "url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p-e1a/FR/SPO-FR41063_8.parquet",
@@ -339,7 +339,7 @@
     "format": "parquet",
     "content_type": "application/octet-stream",
     "sha256": "6cb4003f8dc7a991df00a0a4e2eab70e383d1afcca89d4858d44e87a686b1ec2",
-    "date_collecte": "2026-12-30",
+    "date_collecte": "2026-12-31",
     "taille_octets": 228728
   },
   "aee_no2_ajaccio_confina2_continu": {
@@ -349,9 +349,9 @@
     "licence": "Réutilisation libre (CC-BY 4.0) — attribution : Agence européenne pour l'environnement (AEE). Donnée produite par Qualitair Corse, rapportée par le LCSQA/Ineris",
     "format": "parquet",
     "content_type": "application/octet-stream",
-    "sha256": "a7f49395cbe6ac3763955bf516512fc19c9e9477e4b817189530ed543d29ed44",
-    "date_collecte": "2026-12-30",
-    "taille_octets": 135932
+    "sha256": "ef4682c8a4e1c7432f875a065b3bf6270b0f5b6abcbefaeed19456f7b5081d8b",
+    "date_collecte": "2026-12-31",
+    "taille_octets": 136120
   },
   "aee_no2_bastia_giraud_valide": {
     "url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p-e1a/FR/SPO-FR41002_8.parquet",
@@ -361,7 +361,7 @@
     "format": "parquet",
     "content_type": "application/octet-stream",
     "sha256": "7012eca56309683af39e1f9dea4601cf2a0eab20ee6424e64943863583c50979",
-    "date_collecte": "2026-12-30",
+    "date_collecte": "2026-12-31",
     "taille_octets": 1517072
   },
   "aee_no2_bastia_giraud_continu": {
@@ -371,9 +371,9 @@
     "licence": "Réutilisation libre (CC-BY 4.0) — attribution : Agence européenne pour l'environnement (AEE). Donnée produite par Qualitair Corse, rapportée par le LCSQA/Ineris",
     "format": "parquet",
     "content_type": "application/octet-stream",
-    "sha256": "699a2399cacd2576dbbd49406d0769b8b568f0afaa8efe10733b401cd40b025c",
-    "date_collecte": "2026-12-30",
-    "taille_octets": 137162
+    "sha256": "632ca3672c9a9bbb3e5eb115f70c8ede855d9101cfcd562c35a370e9943d192c",
+    "date_collecte": "2026-12-31",
+    "taille_octets": 137363
   },
   "aee_no2_bastia_montesoro_valide": {
     "url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p-e1a/FR/SPO-FR41017_8.parquet",
@@ -383,7 +383,7 @@
     "format": "parquet",
     "content_type": "application/octet-stream",
     "sha256": "30918ea81da6f84648a8bf63da0ff17f50ae98cf9e37cdb17aa866b50d6c527d",
-    "date_collecte": "2026-12-30",
+    "date_collecte": "2026-12-31",
     "taille_octets": 1464289
   },
   "aee_no2_bastia_montesoro_continu": {
@@ -393,9 +393,9 @@
     "licence": "Réutilisation libre (CC-BY 4.0) — attribution : Agence européenne pour l'environnement (AEE). Donnée produite par Qualitair Corse, rapportée par le LCSQA/Ineris",
     "format": "parquet",
     "content_type": "application/octet-stream",
-    "sha256": "4515ad38f8d1e5ad377fd21e94d12e0b41b8a93fa23df4809c34d344125759f8",
-    "date_collecte": "2026-12-30",
-    "taille_octets": 136905
+    "sha256": "37e33385e1c863019115cd574b8b2d900eba13ff65c237a6501fe0a3cb6fd6c5",
+    "date_collecte": "2026-12-31",
+    "taille_octets": 137099
   },
   "aee_no2_bastia_marana_valide": {
     "url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p-e1a/FR/SPO-FR41004_8.parquet",
@@ -405,7 +405,7 @@
     "format": "parquet",
     "content_type": "application/octet-stream",
     "sha256": "346b84c38ef24fbe53f60f4381f9bbf688cb3a2f3af086d3c83d2a4ad25155d3",
-    "date_collecte": "2026-12-30",
+    "date_collecte": "2026-12-31",
     "taille_octets": 1487751
   },
   "aee_no2_bastia_marana_continu": {
@@ -415,9 +415,9 @@
     "licence": "Réutilisation libre (CC-BY 4.0) — attribution : Agence européenne pour l'environnement (AEE). Donnée produite par Qualitair Corse, rapportée par le LCSQA/Ineris",
     "format": "parquet",
     "content_type": "application/octet-stream",
-    "sha256": "92d5cb563644ff03e3471a8c96e16bda2764f8d28d8906fa89a73beb60de6b4f",
-    "date_collecte": "2026-12-30",
-    "taille_octets": 136828
+    "sha256": "705041e6a88be29ad3b8621a121e5f5affe603cd8473bae3c3650cbb9d0df6c1",
+    "date_collecte": "2026-12-31",
+    "taille_octets": 137028
   },
   "meteo_horaire_corse_2020_2024": {
     "url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/HOR/H_20_previous-2020-2024.csv.gz",
@@ -442,7 +442,7 @@
     "entetes": {
       "apikey": "${GEODAIR_KEY}"
     },
-    "date_collecte": "2026-12-30",
+    "date_collecte": "2026-12-31",
     "taille_octets": 4984
   },
   "entsoe_sarco_2020_entrant": {
